@@ -4,7 +4,7 @@ Master of Management in Analytics student at McGill University. I turn business 
 
 - **Looking for:** Data / Business Intelligence Analyst roles
 - **Tools:** Python · SQL · PyTorch · Gurobi · AWS Bedrock · Streamlit
-- **Portfolio:** https://evaxzhang.github.io · [LinkedIn](https://www.linkedin.com/in/yawen-zhang-2003-sep23/)
+- **Portfolio:** https://evaxzhang.github.io · [LinkedIn](https://www.linkedin.com/in/evelyn-zhang-2003-sep23/)
 
 **Featured projects**
 
